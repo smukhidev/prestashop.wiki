@@ -44,10 +44,10 @@ Please follow these steps to install the shurjoPay Payment Gateway module.
 ![SHURJOPAY in Prestashop Admin Panel](https://github.com/smukhidev/prestashop/blob/master/images/adminpanel.png?raw=true)
 
 * Follow Step 6
-![SHURJOPAY Configure Page](images/configure.png)
+![SHURJOPAY Configure Page](https://github.com/smukhidev/prestashop/raw/master/images/configure.png)
 
 * Show In Checkout Page(Step 9)
-![Checkout Page](images/checkout.png)
+![Checkout Page](https://github.com/smukhidev/prestashop/raw/master/images/checkout.png)
 
 
 ---------------------------------------------------------------------------------
